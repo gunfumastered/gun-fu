@@ -17,8 +17,8 @@ Close-quarters gun takedowns for GTA VI. Walk up to somebody with a pistol, pres
 
 | You use | Download |
 |---|---|
-| The Kerosene menu (0.10.0 or newer) | `GunFu-1.0-Kerosene.zip` |
-| No menu at all | `GunFu-1.0-Standalone.zip`, with its own menu on F7 |
+| The Kerosene menu (0.10.0 or newer) | `GunFu-1.0.1-Kerosene.zip` |
+| No menu at all | `GunFu-1.0.1-Standalone.zip`, with its own menu on F7 |
 
 Both need ViceHook 0.3.4 or newer and the Xbox Series game build 1.0.2.1. Never install both.
 
@@ -51,9 +51,13 @@ An execution lets go by itself if you don't shoot for about 8 seconds.
 ## Something doesn't work?
 
 - **Nothing happens on G:** you need a pistol in your hand and somebody right in front of you, on even ground. It doesn't work in a car or on story characters.
-- **The Status line says "Off":** your game build isn't supported.
+- **The Status line says "Off":** there's no switch for it, the text after "Off" is the reason:
+  - "needs game build 1.0.2.1": your game is another version. Only the Xbox Series build 1.0.2.1 works.
+  - "the game's skeleton routines aren't where 1.0.2.1 has them": update to Gun Fu 1.0.1 or newer.
+  - "another mod or your launcher changed the game's code": try it with only the mods Gun Fu needs, and send the log.
+  - "after a fault: restart": restart the game.
 - **"Gun Fu is in the mods folder twice":** keep only one `GunFu.asi`.
-- **Still stuck?** Open an [issue](../../issues) with the lines from `mods\ViceHook.log` that contain "gunfu".
+- **Still stuck?** Open an [issue](../../issues) with your `mods\ViceHook.log` and the name of your launcher. The log can hold folder names of your PC, so take your Windows user name out first.
 
 ## Uninstall
 
