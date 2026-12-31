@@ -17,8 +17,8 @@ Close-quarters gun takedowns for GTA VI. Walk up to somebody with a pistol, pres
 
 | You use | Download |
 |---|---|
-| The Kerosene menu (0.10.0 or newer) | `GunFu-1.0.4-Kerosene.zip` |
-| No menu at all | `GunFu-1.0.4-Standalone.zip`, with its own menu on F7 |
+| The Kerosene menu (0.10.0 or newer) | `GunFu-1.0.5-Kerosene.zip` |
+| No menu at all | `GunFu-1.0.5-Standalone.zip`, with its own menu on F7 |
 
 Both need ViceHook 0.3.4 or newer and the Xbox Series game build 1.0.2.1. Never install both.
 
